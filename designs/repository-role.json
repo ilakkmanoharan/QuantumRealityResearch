@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "family": "QUANTUM",
+  "role": "book",
+  "visibility": "public",
+  "book": "QuantumRealityResearch",
+  "cutover": "staged",
+  "legacy_authority_preserved": true
+}
