@@ -1,0 +1,24 @@
+{
+  "schema": "research-observability.v1",
+  "family": "QUANTUM",
+  "observed_at": "2026-12-30T19:38:25.276Z",
+  "coverage_complete": false,
+  "nodes": [],
+  "repositories": [
+    {
+      "role": "book",
+      "pr_total": 0,
+      "pr_open": 0,
+      "pr_closed": 0,
+      "search_incomplete": false,
+      "source_head": "c8332a06572b3cc68bbf5a690345df9380799b1c",
+      "workflow_runs_total": 0,
+      "latest_run": null,
+      "worker_enabled": null
+    }
+  ],
+  "history_metrics": {},
+  "automations": [],
+  "role": "book",
+  "visibility": "public"
+}
