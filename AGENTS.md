@@ -9,3 +9,32 @@ Follow [repository role](designs/REPOSITORY_ROLE.md). Use immutable evidence, ex
 ## Research project observability v1
 
 Follow [project observability](designs/RESEARCH_PROJECT_OBSERVABILITY.md) and [checkpoint](research/observability/STATUS.md). Read-only publication-facing projection. Do not create or lease execution tasks; private content remains private. Use stable IDs, objective milestone, nested reduction/hypothesis issues, exact Lean evidence and explicit blockers. Do not infer a completed proof from PR status or copied artifacts. Keep existing task ownership; do not acquire an independent execution lease.
+
+## X1–X5 post-authorship delivery and independent assurance (2026-12-31)
+
+Owner: Ilakkuvaselvi Manoharan. Apply the shared LemmaPilot post-authorship contract to new and historical research, within this repository's existing role. Do not acquire an additional research lease or change publication authority.
+
+- **X1:** Immediately preserve the exact authored PR/head, provenance and approved public-safe artifacts in every applicable owner route; record actual readback or a specific blocker. Passive backups replicate through the designated route only.
+- **X2:** Every substantive PR has a focused full-scope manuscript and reviewed PDF, reciprocal links, and versioned Lean sources, exact statement/source hashes, pinned tools, axiom/checker evidence and scope. Open or failed proof obligations must be explicitly labeled; technical-only PRs require technical notes and tests, not fabricated proofs.
+- **X3:** Distribute eligible distinct versions under accurate authorship and AI disclosure through official venue mechanisms; prioritize owner repositories, then eligible LeftToSolve, CSLib, Mathlib, formal conjectures/papers and other qualified venues. Record real receipts; never duplicate, bypass eligibility, expose private data or count forks as external submissions.
+- **X4:** Reconcile unique authored/internal/external PRs, merged/waiting/closed-unmerged, documented rejection, paper and verification receipts, missing coverage and timing. Existing authorized roles handle hourly evidence reporting, five-hour owner email and daily public-safe X aggregate; draft if no authorized integration.
+- **X5:** Review closures or checker rejections at the next hourly check, distinguish reasons, repair evidence and paper as needed, and prepare constructive, evidence-based outreach only where appropriate. No unsolicited automated mentions, repeated pressure, or policy bypass. An independent checker flags gaps; repairs and submissions remain with the existing authorized writer.
+
+~~~mermaid
+flowchart TD
+    A[Authored PR at exact head] --> B[X1 Preserve and read back]
+    B --> C[X2 Check paper and verification attachment]
+    C --> D[X3 Eligible distribution and receipts]
+    D --> E[X4 Reconciled metrics and reporting]
+    E --> F{New closure or rejection?}
+    F -->|Yes| G[X5 Diagnose repair and review outreach]
+    G --> E
+    F -->|No| H[Next authorized research objective]
+    I[Independent checker] --> J{Evidence complete?}
+    E --> J
+    G --> J
+    J -->|Gap| K[Alert owner and existing writer]
+    J -->|Pass| H
+~~~
+
+Preserve the immediate exact eligible official-proof path: it must not wait on unrelated parent, mirror or reporting work. Preserve zero-paid-compute, private-release, repository-role and current single-writer gates. This policy is not authorization for another worker.
